@@ -1,0 +1,3 @@
+-r requirements.txt
+torch==2.8.0
+ctgan==0.12.1
