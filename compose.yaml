@@ -1,0 +1,12 @@
+services:
+  api:
+    build: .
+    ports: ["127.0.0.1:8000:8000"]
+    volumes: ["./artifacts:/app/artifacts:ro"]
+  dashboard:
+    build: .
+    ports: ["127.0.0.1:8501:8501"]
+    volumes: ["./artifacts:/app/artifacts:ro"]
+    environment:
+      BASELINE_ONLY: "1"
+    command: ["python","-m","streamlit","run","dashboard.py","--server.address=0.0.0.0","--server.headless=true","--browser.gatherUsageStats=false"]

@@ -1,0 +1,4 @@
+-r requirements.txt
+mlflow>=3.5,<4
+xgboost>=3,<4
+ipykernel>=6,<8
